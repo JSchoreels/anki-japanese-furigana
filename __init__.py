@@ -46,9 +46,9 @@ def setupGuiMenu():
     )
     ignoreNumbers.toggled.connect(config.setIgnoreNumbers)
 
-    mw.form.menuTools.addSeparator()
-    mw.form.menuTools.addAction(useRubyTags)
-    mw.form.menuTools.addAction(ignoreNumbers)
+    menu = mw.form.menuTools.addMenu("Japanese Furigana")
+    menu.addAction(useRubyTags)
+    menu.addAction(ignoreNumbers)
 
 
 def tooltip_with_shortcut(tip, shortcut_name):
